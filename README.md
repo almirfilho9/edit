@@ -1,12 +1,20 @@
 # edit
 
-ECHO is off.
+editor de texto
 
 ## Como usar
 
-Abra o arquivo principal diretamente no navegador
+não
 
+## Instalação
+
+```bash
+não
 ```
+
+## Tecnologias utilizadas
+
+- electron
 
 ## Preview
 
