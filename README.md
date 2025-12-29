@@ -1,15 +1,15 @@
 # edit
 
-editor de texto
+Editor de texto simples em electron
 
 ## Como usar
 
-não
+npm start
 
 ## Instalação
 
 ```bash
-não
+npm install
 ```
 
 ## Tecnologias utilizadas
