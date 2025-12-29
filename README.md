@@ -10,7 +10,7 @@ Abra o arquivo principal diretamente no navegador
 
 ## Preview
 
-![Preview 1](preview-desktop.png
+![Preview 1](preview-desktop.png)
 
 ## Contribuição
 
