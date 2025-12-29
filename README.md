@@ -1,20 +1,12 @@
 # edit
 
-Editor de textos em electron
+ECHO is off.
 
 ## Como usar
 
-npm start
+Abra o arquivo principal diretamente no navegador
 
-## Instalação
-
-```bash
-npm install
 ```
-
-## Tecnologias utilizadas
-
-- electron
 
 ## Preview
 
