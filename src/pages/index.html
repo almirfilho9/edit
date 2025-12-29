@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Editor</title>
+</head>
+<body>
+  <textarea id="editor" style="width:100%;height:90vh;"></textarea>
+
+  <script>
+    const { ipcRenderer } = require('electron');
+    const editor = document.getElementById('editor');
+
+    // Recebe novo arquivo
+    ipcRenderer.on('file-new', (event, file) => {
+      document.title = file.name;
+      editor.value = file.content;
+    });
+
+    // Recebe arquivo aberto
+    ipcRenderer.on('file-opened', (event, file) => {
+      document.title = file.name;
+      editor.value = file.content;
+    });
+
+    // Recebe "Salvar"
+    ipcRenderer.on('request-content-save', async () => {
+      await ipcRenderer.invoke('save-file', editor.value);
+    });
+
+    // Recebe "Salvar como"
+    ipcRenderer.on('request-content-save-as', async () => {
+      await ipcRenderer.invoke('save-file-as', editor.value);
+    });
+
+    // Quando salvar como, atualiza título
+    ipcRenderer.on('file-saved-as', (event, file) => {
+      document.title = file.name;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "name": "edit",
+  "version": "1.0.0",
+  "description": "Editor de texto simples em Electron",
+  "main": "main.js",
+
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+
+  "dependencies": {},
+
+"devDependencies": {
+  "electron": "^39.2.3",
+  "electron-builder": "^22.14.13"
+}
+,
+
+  "build": {
+    "appId": "com.edit.app",
+    "productName": "Edit",
+    "directories": {
+      "output": "dist"
+    },
+
+    "files": [
+      "main.js",
+      "src/**/*",
+      "package.json"
+    ],
+
+    "win": {
+      "target": "nsis",
+      "forceCodeSigning": false
+    },
+
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
